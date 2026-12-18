@@ -14,7 +14,17 @@ https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-theme
 
 Select **Estilo Mac** from the theme picker. Change the wallpaper from the background picker to try the other photographs.
 
-The standard theme package provides the palette and wallpapers. The rounded screen frame, custom dock, expanded tray, media widget, and wallpaper-driven recoloring from the original local setup are separate customizations.
+## Optional plugins
+
+The theme installs the palette and three wallpapers. To add parts of the Estilo Mac desktop, open the README for each plugin you want. Each has its own install and removal commands for Omarchy 4.6.1 or newer.
+
+| Plugin | What it adds |
+| --- | --- |
+| [Estilo Mac Dock](https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-dock) | Running-app indicators, window previews on hover, and minimize animations. |
+| [Estilo Mac Frame](https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-frame) | Rounded corners connected to the top bar when Estilo Mac is active. |
+| [Estilo Mac Media](https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-media) | Playback, seeking, volume, a spectrum meter, and opt-in online artwork and synchronized lyrics. |
+| [Estilo Mac Notifications](https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-notifications) | Recent notifications grouped in stacks behind a bell in the bar. |
+| [Estilo Mac Tray](https://github.com/MarcianoDeHolanda/omarchy-estilo-mac-tray) | An always-expanded tray for background apps. |
 
 ## Wallpaper credits
 
